@@ -21,15 +21,15 @@ Welcome to my GitHub profile! Here you can see some stats about my activity and 
 
 ## 📊 GitHub Stats
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&theme=radical)
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=divyagit21&show_icons=true&count_private=true&theme=radical)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=divyagit21&layout=compact&theme=radical)
 
 ## 🔧 Activity & Contributions
 
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=divyagit21&theme=radical)
 
-![PRs, Issues, Commits](https://github-readme-activity-graph.cyclic.app/graph?username=YOUR_USERNAME&theme=react-dark)
+![PRs, Issues, Commits](https://github-readme-activity-graph.cyclic.app/graph?username=divyagit21&theme=react-dark)
 
 ---
 
