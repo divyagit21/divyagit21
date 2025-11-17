@@ -1,4 +1,4 @@
-## Hello ,I am Divya
+## Hi, I am Divya
 
 I'm a Computer Science student with a passion for building fun and creative projects that solve my everyday problems. I enjoy the process of coding, debugging, and bringing ideas to life through technology.
 
