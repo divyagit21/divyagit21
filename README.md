@@ -22,7 +22,7 @@ Currently exploring AI and experimenting with integrating AI features into my pr
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=divyagit21&show_icons=true&count_private=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=divyagit21&show_icons=true&count_private=true&theme=radical&hide_rank=true)
 
 
 
